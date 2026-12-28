@@ -1,0 +1,16 @@
+Coloque as novas fotos, GIFs e vídeos nestas pastas:
+
+    novas-fotos/[nome do projeto]/   fotos (jpg, png, webp, avif)
+    novas-fotos/GIFS/                GIFs animados
+    novas-fotos/VIDEOS/              vídeos mp4, webm, mov ou m4v
+
+Depois rode no terminal:
+
+    npm run fotos
+
+As fotos são convertidas para .webp e entram depois das fotos atuais.
+Os GIFs mantêm a animação e também aparecem na galeria. Os vídeos são
+copiados para a galeria com controles de reprodução.
+
+Os originais processados ficam em novas-fotos/processadas/, preservando
+as subpastas de cada projeto. A pasta VIDEOS está vazia no momento.

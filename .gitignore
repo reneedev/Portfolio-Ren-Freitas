@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.wrangler/
+*.tsbuildinfo
+
+# Keep camera/original exports locally; publish the optimized WebP/MP4 siblings instead.
+/novas-fotos/Selecionadas/carrossel/skate paris 5.jpg
+/novas-fotos/Selecionadas/home/skate paris 5.jpg
+/novas-fotos/Series selecionadas/fotos renata/3.jpg
+/novas-fotos/Series selecionadas/0 - Claridades/IMG_0842.JPG
+/novas-fotos/Series selecionadas/3 - Mel Praça preto e branco/C0180.MP4
+/novas-fotos/VIDEOS/C0180.MP4
+/novas-fotos/VIDEOS/APOTEOSY - YO TE QUIERO.mp4
