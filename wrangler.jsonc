@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "rene-freitas-portfolio",
+  "name": "portfolio-ren-freitas",
   "compatibility_date": "2026-12-28",
   "build": {
     "command": "npm run build"
